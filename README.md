@@ -16,4 +16,5 @@ Direktori saluran, grup, dan bot Telegram bahasa Indonesia.
 | Programmer Indonesia | Grup programming | [Gabung](https://t.me/indoprogrammers) | [Detail](groups/id-prog.md) |
 
 ## Bot Telegram
+- [IMBA Wallet Bot](https://t.me/imbawallet_bot) — Dompet kripto multi-chain (USDT TRC-20/TON, TON, BTC), kartu virtual Visa/Mastercard (Apple Pay, Google Pay, 3-D Secure), eSIM perjalanan 150+ negara, dan 20.000+ gift card digital ([imbawallet.com](https://imbawallet.com/)).
 
